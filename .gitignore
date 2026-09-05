@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Generated scans (the curated reference result is committed separately)
+results/runs/
+
+# Large raw SDR recordings
+*.iq
+*.raw
+*.wav
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
